@@ -1,0 +1,50 @@
+/* Page background */
+body {
+    background-color: #eeeeee;
+    font-family: Arial, sans-serif;
+    margin: 0;
+}
+
+/* White centered card */
+.card {
+    width: 650px;
+    margin: 40px auto;
+    background-color: white;
+    padding: 40px;
+    border-radius: 20px;
+}
+
+/* Main title */
+h1 {
+    text-align: center;
+    color: #2e8b2e;
+    font-size: 60px;
+    margin-bottom: 10px;
+}
+
+/* Section headings */
+h2 {
+    text-align: center;
+    color: #2e8b2e;
+    font-size: 32px;
+}
+
+/* Paragraph text */
+p {
+    line-height: 1.6;
+    color: #333;
+}
+
+/* Green info box */
+.fact-box {
+    background-color: #2e8b2e;
+    color: white;
+    padding: 20px;
+    border-radius: 15px;
+    margin: 30px 0;
+    
+}
+
+.fact-box h3 {
+    margin-top: 0;
+}
